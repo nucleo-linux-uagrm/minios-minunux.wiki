@@ -1,4 +1,4 @@
 Welcome to the minios-minunux wiki!
 
-MiniOS Minunux
-Metodos de instalación
+* MiniOS Minunux
+* Metodos de instalación
