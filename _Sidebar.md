@@ -1,4 +1,11 @@
-- [Métodos de instalación](seccion-1)  <!-- Verde: Esto es un enlace a una página de métodos de instalación -->
-  - [Instalación Uno](instalacion-uno)  <!-- Verde: Subenlace a una página de Instalación Uno -->
-  - [Instalación Dos](instalacion-dos)  <!-- Verde: Subenlace a una página de Instalación Dos -->
-  - [Instalación Ventoy](instalacion-ventoy)  <!-- Verde: Subenlace a una página de Instalación Ventoy -->
+- [Página principal](home.md)
+- [Métodos de instalación](metodos-de-instalacion.md)
+  - [Instalación clásica](instalacion-clasica.md)
+  - [Instalación con Ventoy](instalacion-con-ventoy.md)
+  - [Instalación con Balena Etcher](instalacion-con-balena-etcher.md)
+- [Módulos](modulos.md)
+  - [Instalar módulos](instalar-modulos.md)
+  - [Desinstalar módulos](desinstalar-moduos.md)
+  - [Crear módulos](crear-modulos.md)
+- [Contribución](contribucion.md)
+  - [Instroducción](introduccion.md)
