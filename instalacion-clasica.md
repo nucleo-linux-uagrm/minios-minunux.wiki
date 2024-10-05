@@ -12,18 +12,33 @@ Pasos para realizar la instalación de MiniOS Minunux
 se recomienda verificar que los comandos usados en esta guía los tengan presentes en sus sistemas
 Ejecutar los siguientes comandos:
 
-> Advertencia: tome en cuenta que el dispositivo sera formateado completamente
+Identificar el dispositivo
 
-1. ```lsblk``` (identificar el dispositivo, ejemplo: /dev/sdb 8GB)
-2. ```fdisk /dev/sdb``` (manipula la tabla de particiones del dispositivo /dev/sdb)
-3. presione ```o``` para crear la nueva tabla de partición como MBR (Master Boot Record)
-4. presione ```n``` para añadir una nueva partición
-5. presione ```p``` para seleccionar el tipo de partición; **primaria**
-6. presione ```Enter``` (numero de partición default)
-7. presione ```Enter``` (primer sector: default)
-8. presione ```Enter``` (ultimo sector: default)
-9. presione ```w``` (escribe la tabla del disco con todos los cambios realizados y sale de fdisk)
+    fernando@home:$ lsblk 
+    NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+    sda      8:0    0 931,5G  0 disk 
+    ├─sda1   8:1    0     1G  0 part /boot/efi
+    ├─sda2   8:2    0     1G  0 part /boot
+    ├─sda3   8:3    0   702G  0 part /
+    └─sda5   8:5    0 227,5G  0 part 
+    sdb      8:16   0 111,8G  0 disk            <- dispositivo (pendrive) donde se desea instalar
 
+
+> Advertencia: Tome en cuenta el nombre del dispositivo y que este no este montado
+
+**Preparando el dispositivo /dev/sdb**
+
+> los comandos se deben ejecutar como "root" o en su defecto "sudo"
+
+    dd if=/dev/zero of=/dev/sdb bs=4096 count=273  # elimina todo el contenido del disco
+
+    echo -e "o\nn\np\n1\n\n\nw" | fdisk /dev/sdb   # crea una nueva tabla de partición MBR (DOS) con una partición primaria
+
+    mkfs.ext4 /dev/sdb1                            # formatea la partición 1 con el sistema de archivos Ext4
+
+    mkdir -p /mnt/{iso,minios}                     # Crea 2 directorios donde se va montar el disco de imagen (ISO) y el dispositivo sdb1
+
+    mount /dev/sdb1 /mnt/minios
 
 
 
