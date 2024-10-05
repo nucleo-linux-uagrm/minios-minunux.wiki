@@ -1,0 +1,4 @@
+- [Página principal](home)
+- [Sección 1](seccion-1)
+  - [Subsección 1.1](subseccion-1-1)
+- [Sección 2](seccion-2)
