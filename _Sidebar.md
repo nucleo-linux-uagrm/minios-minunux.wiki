@@ -1,4 +1,4 @@
-- [Página principal](home)
-- [Sección 1](seccion-1)
-  - [Subsección 1.1](subseccion-1-1)
-- [Sección 2](seccion-2)
+- [Métodos de instalación](seccion-1)  <!-- Verde: Esto es un enlace a una página de métodos de instalación -->
+  - [Instalación Uno](instalacion-uno)  <!-- Verde: Subenlace a una página de Instalación Uno -->
+  - [Instalación Dos](instalacion-dos)  <!-- Verde: Subenlace a una página de Instalación Dos -->
+  - [Instalación Ventoy](instalacion-ventoy)  <!-- Verde: Subenlace a una página de Instalación Ventoy -->
