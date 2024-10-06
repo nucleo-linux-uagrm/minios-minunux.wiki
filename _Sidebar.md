@@ -1,8 +1,7 @@
 - [Página principal](home)
 - [Métodos de instalación](metodos-de-instalacion)
-  - [Booteable con Ventoy](booteable-con-ventoy)
-  - [Booteable con Balena Etcher](booteable-con-balena-etcher)
-  - [Instalación clásica](instalacion-clasica)
+  - [Crear pendrive booteable](crear-pendrive-booteable)
+  - [Metodos de instalación](metodos-de-instalacion)
 
 - [Módulos](modulos)
   - [Instalar módulos](instalar-modulos)
