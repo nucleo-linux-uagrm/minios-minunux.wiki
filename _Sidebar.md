@@ -1,8 +1,9 @@
 - [Página principal](home)
 - [Métodos de instalación](metodos-de-instalacion)
-  - [Instalación clásica](instalacion-clasica)
   - [Booteable con Ventoy](booteable-con-ventoy)
   - [Booteable con Balena Etcher](booteable-con-balena-etcher)
+  - [Instalación clásica](instalacion-clasica)
+
 - [Módulos](modulos)
   - [Instalar módulos](instalar-modulos)
   - [Desinstalar módulos](desinstalar-moduos)
