@@ -36,9 +36,24 @@ Identificar el dispositivo
 
     mkfs.ext4 /dev/sdb1                            # formatea la partición 1 con el sistema de archivos Ext4
 
-    mkdir -p /mnt/{iso,minios}                     # Crea 2 directorios donde se va montar el disco de imagen (ISO) y el dispositivo sdb1
+    mkdir -p /mnt/{iso,usb}                        # Crea 2 directorios donde se va montar el disco de imagen (ISO) y el dispositivo (usb)
 
-    mount /dev/sdb1 /mnt/minios
+    mount /dev/sdb1 /mnt/usb                       # Monta el dispositivo en el directorio /mnt/usb
+
+    mount minios*minunux*.iso /mnt/iso             # Monta la imagen ISO en el directorio /mnt/iso
+
+    cp -r /mnt/iso/minios /mnt/usb                 # Copia el contenido de la ISO en el directorio usb
+
+    umount /mnt/iso                                # desmonta la imagen ISO
+
+    bash /mnt/usb/minios/boot/bootinst.sh          # Ejecuta el script para cargar el arranque
+
+    umount /mnt/usb                                # Desmonta el dispositivo usb
+
+    rm -rf /mnt/{iso,usb}                          # Elimina los directorios innecesarios
 
 
+Listo!
+
+    
 
