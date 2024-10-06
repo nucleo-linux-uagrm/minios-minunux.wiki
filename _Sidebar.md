@@ -1,11 +1,10 @@
 - [Página principal](home)
 - [Métodos de instalación](metodos-de-instalacion)
   - [Crear pendrive booteable](crear-pendrive-booteable)
-  - [Metodos de instalación](metodos-de-instalacion)
-
+  - [Métodos de instalación](metodos-de-instalacion)
 - [Módulos](modulos)
   - [Instalar módulos](instalar-modulos)
   - [Desinstalar módulos](desinstalar-moduos)
   - [Crear módulos](crear-modulos)
 - [Contribución](contribucion)
-  - [Instroducción](introduccion)
+  - [Introducción](introduccion)
