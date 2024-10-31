@@ -1,22 +1,9 @@
 # Instalación
 
-Se necesita preparar un dispositivo 
+Esta sección es para tener un registro de los métodos de instalación de MiniOS Minunux
+A continuación se va listar todas los métodos de instalación
 
-
-## Crear un pendrive booteable
-
-Esta sección es para explicar como tener un dispositivo (pendrive) booteable para poder iniciar MiniOS en vivo (No instalado)
-
-### Con Ventoy
-Para este ejemplo, se va a tomar como referencia un sistema Linux como host
-1. Descargar Ventoy (tar.gz) desde su sitio web: [https://www.ventoy.net/en/download.html](https://www.ventoy.net/en/download.html)
-2. Descomprimir: ```tar -xzvf ventoy*linux*.tar.gz```
-3. Ejecutar: ```sudo ./VentoyGUI.x86_64```
-
-## Métodos de instalación
-Esta sección es una recopilación de diferentes métodos de instalación
-
-* Clásico
+* [Clásico](instalacion#clasico)
 * MiniOS Installer
 * Rufus
 
