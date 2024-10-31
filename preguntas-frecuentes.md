@@ -1,7 +1,7 @@
 # Preguntas frecuentes (FAQ)
 
 1. ¿Cuales son las credenciales?  
-Las credenciales son:
+Las credenciales son:  
 `estudiante:nucleolinux`  
 `root:toor`
 
