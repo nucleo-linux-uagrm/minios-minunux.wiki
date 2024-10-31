@@ -1,5 +1,5 @@
 - [Página principal](home)
-- [Métodos de instalación](metodos-de-instalacion)
+- [Instalación](instalacion)
 - [Crear pendrive booteable](crear-pendrive-booteable)
 - [Módulos](modulos)
   - [Instalar módulos](instalar-modulos)
