@@ -1,11 +1,11 @@
-# Instalación
+# Instalación :minidisc: 
 
 Esta sección es para tener un registro de los métodos de instalación de MiniOS Minunux
 A continuación se va listar todas los métodos de instalación
 
 * [Clásico](instalacion#clásico)
-* MiniOS Installer
-* Rufus
+* [MiniOS Installer](instalacion#minios-installer) 
+* EtchDroid 
 
 ***
 
@@ -71,18 +71,15 @@ reiniciar el equipo, iniciar desde el pendrive y Listo!
 
 ## MiniOS installer
 
+En esta sección se va explicar las características que tiene el instalador simple, solo se necesita configurar lo siguiente:
+
+* configurar el dispositivo seleccionado ej: /dev/sdX
+* configurar el sistema de arhivos, ej: ext4(recomendado), ext3, ext2, btrfs, NTFS o Fat32 
+* marcar la opción EFI si desea obtener este soporte en su instalación
+* presionar en "instalar" y confirmar que desea utilizar continuar con la instalación
+* listo! 
+
 > Recomendación: Utilice los sistemas de archivos nativos de Linux (ext2, ext3, ext4 o btrfs), el resto de sistemas de archivos requieren una configuración extra si el dispositivo tiene un tamaño superior a 16GB
-
-
-En esta sección se va explicar las características que tiene el instalador simple:
-
-
-**Identificar el dispositivo destino**
-
-El instalador cuenta con una lista de dispositivos (discos) conectados al ordenador, cada opción cuenta con esta información de dispositivos, ej: **sda(8GB)**
-
-* nombre del dispositivo: sda
-* tamaño del dispositivo: 8GB
 
 
 
