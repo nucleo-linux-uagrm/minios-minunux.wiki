@@ -3,7 +3,7 @@
 Esta sección es para tener un registro de los métodos de instalación de MiniOS Minunux
 A continuación se va listar todas los métodos de instalación
 
-* [Clásico](instalacion#clasico)
+* [Clásico](instalacion#clásico)
 * MiniOS Installer
 * Rufus
 
