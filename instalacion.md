@@ -5,7 +5,7 @@ A continuación se va listar todas los métodos de instalación
 
 * [Clásico](instalacion#clásico)
 * [MiniOS Installer](instalacion#minios-installer) 
-* EtchDroid 
+* [Rufus](instalacion#rufus)
 
 ***
 
@@ -71,9 +71,4 @@ En esta sección se va explicar las características que tiene el instalador sim
 
 > Recomendación: Utilice los sistemas de archivos nativos de Linux (ext2, ext3, ext4 o btrfs), el resto de sistemas de archivos requieren una configuración extra si el dispositivo tiene un tamaño superior a 16GB
 
-
-
-
-
- 
-
+## Rufus
