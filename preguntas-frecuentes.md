@@ -12,4 +12,4 @@ Respuesta corta, NO
 Necesita desactivar la opción "Secure Boot" de la BIOS/EUFI SetUp, esto se debe a que el kernel no esta firmado
 
 4. ¿ Por que el kernel no esta firmado?  
-El kernel no esta firmado para poder tener soporte a AUFS y NTFS3
+El kernel no esta firmado para tener la integración de AUFS y NTFS3
