@@ -3,4 +3,3 @@
 - [Crear pendrive booteable](crear-pendrive-booteable)
 - [Módulos](modulos)
 - [Contribución](contribucion)
-  - [Introducción](introduccion)
