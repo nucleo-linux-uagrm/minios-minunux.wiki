@@ -2,8 +2,5 @@
 - [Instalación](instalacion)
 - [Crear pendrive booteable](crear-pendrive-booteable)
 - [Módulos](modulos)
-  - [Instalar módulos](instalar-modulos)
-  - [Desinstalar módulos](desinstalar-moduos)
-  - [Crear módulos](crear-modulos)
 - [Contribución](contribucion)
   - [Introducción](introduccion)
