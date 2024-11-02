@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de minios-minunux!
+# Bienvenido a la wiki de minios-minunux! :book: 
 
 
 ## Introducción
