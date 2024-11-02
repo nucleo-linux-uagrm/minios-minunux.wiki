@@ -1,4 +1,4 @@
-# Preguntas frecuentes (FAQ)
+# Preguntas frecuentes (FAQ) :question: 
 
 1. ¿Cuales son las credenciales?  
 Las credenciales son:  
