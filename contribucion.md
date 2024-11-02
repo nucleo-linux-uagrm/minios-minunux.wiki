@@ -60,7 +60,7 @@ Si el paquete que esta creando requiere dependencias, es necesario agregar este 
 
 El contenido de este directorio debe tener la siguiente estructura
 
-    hola-mundo.1.0.2_amd64/          # directorio del paquete
+    hola-mundo_1.0.2_amd64/          # directorio del paquete
     ├── bin                          # directorio /bin
     │   └── holamundo                # binario, comando o script "holamundo"
     └── DEBIAN                       
