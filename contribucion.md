@@ -9,20 +9,54 @@ Esta sección es para describir las opciones de contribución:
 ## Testing
 
 ## Empaquetador
-La siguiente guía es para explicar como empaquetar un programa
+La siguiente guía es para explicar como empaquetar un programa de manera simple.
 
 ### nombre del directorio de trabajo, ejemplo: 
 
     nombre_version_arch
 
-Ejemplo el paquete Hola Mundo que cuenta con estas caracteristicas:
+Ejemplo el paquete Hola Mundo que cuenta con estas características:
 - nombre: hola-mundo
-- version: 1.0.2
+- versión: 1.0.2
 - arquitectura: amd64
 
 el directorio que debe de crearse es el siguiente:  
 
     hola-mundo_1.0.2_amd64
+
+### DEBIAN
+
+Se debe crear un subdirectorio llamado DEBIAN, este subdirectorio aloja ficheros importantes del paquete, para ser especifico el fichero `control`  
+Contenido de ejemplo del fichero control:
+
+    Package: hola-mundo
+    Version: 1.0.2
+    Section: devel
+    Priority: extra
+    Architecture: amd64
+    Replaces: hola-mundo
+    Installed-Size: 
+    Maintainer: User Name <username0@example.com>
+    Homepage: https://example.com/
+    Description: Breve descripción del paquete
+
+
+### Agregar el tamaño 
+En el fichero `control` existe una parametro llamado `Installed-Size:` , en este parametro se debe agregar el tamaño en `kilobytes (KB)`  
+
+    du -ks hola-mundo_1.0.2_amd64
+    1563 hola-mundo_1.0.2_amd64
+
+Este valor `1563` se debe agregar al parametro donde se especifica el tamaño del paquete.
+
+## IMPORTANTE
+
+Si el paquete que esta creando requiere dependencias, es necesario agregar este parámetro junto con las dependencias y en lo posible las versiones especificas
+
+    Depends: iptables, ufw, etc
+
+
+## Resumen
 
 El contenido de este directorio debe tener la siguiente estructura
 
@@ -36,3 +70,7 @@ El contenido de este directorio debe tener la siguiente estructura
 
 > el directorio DEBIAN y archivo control es muy importante para la creación de un paquete y que este tenga un control cuando se instala
 
+
+### Recursos extra para empaquetar
+
+Si desea profundizar mas sobre empaquetar, se sugiere leer esta guía oficial de Debian: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)
