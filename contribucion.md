@@ -44,10 +44,10 @@ Contenido de ejemplo del fichero control:
 ### Agregar el tamaño 
 En el fichero `control` existe una parametro llamado `Installed-Size:` , en este parametro se debe agregar el tamaño en `kilobytes (KB)`  
 
-    du -ks hola-mundo_1.0.2_amd64
+    du -ks hola-mundo_1.0.2_amd64/
     1563 hola-mundo_1.0.2_amd64
 
-Este valor `1563` se debe agregar al parametro donde se especifica el tamaño del paquete.
+Este valor `1563` se debe agregar al parámetro donde se especifica el tamaño del paquete.
 
 ## IMPORTANTE
 
@@ -71,6 +71,14 @@ El contenido de este directorio debe tener la siguiente estructura
 > el directorio DEBIAN y archivo control es muy importante para la creación de un paquete y que este tenga un control cuando se instala
 
 
-### Recursos extra para empaquetar
+## Creación de paquete
 
-Si desea profundizar mas sobre empaquetar, se sugiere leer esta guía oficial de Debian: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)
+Una vez se tenga listo todo el directorio de trabajo, solo se necesita crear el paquete desde el directorio de trabajo
+
+    dpkg-deb -b hola-mundo_1.0.2_amd64/
+
+Este comando podrá generar un paquete .deb listo para instalarse mendiante el comando dpkg o apt (recomendable)
+
+### Recursos extra para empaquetar :books: 
+
+Si desea profundizar mas sobre empaquetar y utilizar diferentes opciones, se sugiere leer esta guía oficial de Debian: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)
