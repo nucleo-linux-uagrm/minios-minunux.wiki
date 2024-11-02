@@ -24,5 +24,15 @@ el directorio que debe de crearse es el siguiente:
 
     hola-mundo_1.0.2_amd64
 
+El contenido de este directorio debe tener la siguiente estructura
 
+    hola-mundo.1.0.2_amd64/          # directorio del paquete
+    ├── bin                          # directorio /bin
+    │   └── holamundo                # binario, comando o script "holamundo"
+    └── DEBIAN                       
+        └── control
+
+    2 directories, 2 files
+
+> el directorio DEBIAN y archivo control es muy importante para la creación de un paquete y que este tenga un control cuando se instala
 
