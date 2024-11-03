@@ -3,7 +3,7 @@
 Esta sección es para describir las opciones de contribución:
 
 * [Testing](contribucion#testing)
-* [Código](contribucion#codigo)
+* [Código](contribucion#código)
 * [Empaquetador](contribucion#empaquetador)
 
 
