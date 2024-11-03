@@ -11,3 +11,20 @@ Para este ejemplo, se va a tomar como referencia un sistema Linux como host
 ## Con Balena Etcher
 
 ## Con EtchDroid
+EtchDroid es una aplicación de código abierto que te ayuda a escribir imágenes en unidades USB, las siguientes son indexadas de la pagina de F-Droid para mostrar la guía de uso intuitivo:  
+
+<img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/0.png" width="300" height="580" alt="Image description">
+
+<img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/1.png" width="300" height="580" alt="Image description">
+
+<img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/2.png" width="300" height="580" alt="Image description">
+
+<img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/3.png" width="300" height="580" alt="Image description">
+
+<img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/4.png" width="300" height="580" alt="Image description">
+
+<img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/5.png" width="300" height="580" alt="Image description">
+
+
+
+
