@@ -7,7 +7,7 @@ A continuación se va listar todas los métodos de instalación
 
 * [Clásico](instalacion#clásico)
 * [MiniOS Installer](instalacion#minios-installer) 
-* [Rufus](instalacion#rufus)
+* [Rufus (Windows)](instalacion#rufus-windows)
 
 ***
 
@@ -73,7 +73,7 @@ En esta sección se va explicar las características que tiene el instalador sim
 
 > Recomendación: Utilice los sistemas de archivos nativos de Linux (ext2, ext3, ext4 o btrfs), el resto de sistemas de archivos requieren una configuración extra si el dispositivo tiene un tamaño superior a 16GB
 
-## Rufus
+## Rufus (Windows)
 
 En esta sección se va resumir la instalación de MiniOS en rufus
 
