@@ -13,6 +13,8 @@ Para este ejemplo, se va a tomar como referencia un sistema Linux como host
 ## Con EtchDroid
 EtchDroid es una aplicación de código abierto que te ayuda a escribir imágenes en unidades USB, las siguientes son indexadas de la pagina de F-Droid para mostrar la guía de uso intuitivo:  
 
+Enlace: [EtchDroid](https://f-droid.org/es/packages/eu.depau.etchdroid/)
+
 <img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/0.png" width="300" height="580" alt="Image description">
 
 <img src="https://f-droid.org/repo/eu.depau.etchdroid/en-US/phoneScreenshots/1.png" width="300" height="580" alt="Image description">
