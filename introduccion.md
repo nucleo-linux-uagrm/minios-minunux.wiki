@@ -8,4 +8,3 @@ El sistema cuenta con un usuario default con el que el estudiante podrá ingresa
     estudiante:nucleolinux   (login)
     root:toor
 
-> Selecciona una de las opciones del menu en la parte derecha 
