@@ -9,7 +9,50 @@ Esta sección es para describir las opciones de contribución:
 
 ## Testing
 
+Si desea contribuir con testing, es recomendable que tome importancia a la información que se tiene registrado, esta información tiene las funciones esenciales de este proyecto y al mismo tiempo de MiniOS
+
+### Archivo de configuración
+En MiniOS y Minunux, existe un archivo llamado `minios.conf` en el directorio `/etc/minios/`
+
+Es necesario cambiar sus valores de dichos parametros para verificar que estos funcionen correctamente
+
+    USER_NAME="estudiante"
+    USER_PASSWORD="nucleolinux"
+    ROOT_PASSWORD="toor"
+    HOST_NAME="minios"
+    DEFAULT_TARGET="graphical"
+    ENABLE_SERVICES="docker"
+    DISABLE_SERVICES=""
+    SSH_KEY="authorized_keys"
+    CLOUD="false"
+    SCRIPTS="true"
+    HIDE_CREDENTIALS="true"
+    AUTOLOGIN="false"
+    SYSTEM_TYPE="puzzle"
+    EXPORT_LOGS="false"
+    CORE_BUNDLE_PREFIX="00-core"
+    BEXT="sb"
+
+Hay algunos parámetros que solo se pueden cambiar antes del primer arranque, los siguientes parámetros pueden cambiar sin presentar fallas:
+
+    USER_PASSWORD
+    ROOT_PASSWORD
+    ENABLE_SERVICES
+    DISABLE_SERVICES
+    SSH_KEY
+    HIDE_CREDENTIALS
+    AUTOLOGIN
+
+
+
+### Parámetros de arranqe
+
+Sea modo LEGACY o UEFI
+
+
+
 ## Código
+
 Si deseas contribuir con el proyecto a nivel de código, por favor sigue esta guía oficial de GitHub [Contribuyendo a un proyecto](https://docs.github.com/es/get-started/exploring-projects-on-github/contributing-to-a-project)
 
 Los pasos son simples:
@@ -22,8 +65,9 @@ Los pasos son simples:
 
 ## Empaquetador
 La siguiente guía es para explicar como empaquetar un programa de manera simple.
+> Nota.- esta guía no tiene incluido la descripción y/o explicación de la construcción o compilación de un programa.
 
-### nombre del directorio de trabajo, ejemplo: 
+### Directorio de trabajo, ejemplo: 
 
     nombre_version_arch
 
@@ -34,7 +78,7 @@ Ejemplo el paquete Hola Mundo que cuenta con estas características:
 
 el directorio que debe de crearse es el siguiente:  
 
-    hola-mundo_1.0.2_amd64
+    mkdir hola-mundo_1.0.2_amd64
 
 ### DEBIAN
 
@@ -83,7 +127,7 @@ El contenido de este directorio debe tener la siguiente estructura
 > el directorio DEBIAN y archivo control es muy importante para la creación de un paquete y que este tenga un control cuando se instala
 
 
-## Creación de paquete
+## Creación de paquete DEB
 
 Una vez se tenga listo todo el directorio de trabajo, solo se necesita crear el paquete desde el directorio de trabajo
 
