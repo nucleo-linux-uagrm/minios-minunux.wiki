@@ -137,5 +137,5 @@ Este comando podrá generar un paquete .deb listo para instalarse mendiante el c
 
 ### RECURSOS EXTRAS :books: 
 
-Construyendo mi primer paquete: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)  
-Archivo de configuración de MiniOS: [Aquí](https://github.com/minios-linux/minios-live/wiki/Configuration-file)
+* Construyendo mi primer paquete: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)  
+* Archivo de configuración de MiniOS: [Aquí](https://github.com/minios-linux/minios-live/wiki/Configuration-file)
