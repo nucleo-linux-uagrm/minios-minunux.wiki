@@ -1,7 +1,7 @@
 # Instalación :minidisc: 
 
-Esta sección es para tener un registro de los métodos de instalación de MiniOS Minunux
-A continuación se va listar todas los métodos de instalación para diferentes sistemas operativos
+Esta sección es para tener un registro de los métodos de instalación de MiniOS y Minunux.  
+A continuación se va listar todas los métodos de instalación para diferentes sistemas operativos:
 
 - GNU/Linux
 - Windows
@@ -17,10 +17,13 @@ A continuación se va listar todas los métodos de instalación para diferentes 
 
 
 ## Clásico
-En esta sección se va explicar sobre como realizar la instalación clásica (antigua), se va realizar los ejemplos en 2 sistemas operativos:
 
 * Soporte de instalación  
     * Legacy BIOS
+
+En esta sección se va explicar sobre como realizar la instalación clásica (antigua), se va realizar los ejemplos en 2 sistemas operativos:
+
+
 
 
 
