@@ -1,12 +1,16 @@
 # Instalación :minidisc: 
 
 Esta sección es para tener un registro de los métodos de instalación de MiniOS Minunux
-A continuación se va listar todas los métodos de instalación
+A continuación se va listar todas los métodos de instalación para diferentes sistemas operativos
+
+- GNU/Linux
+- Windows
 
 > Todas las instalaciones permiten la persistencia, esto quiere decir que sus datos no se borraran después de hacer reinicio
 
 * [Clásico](instalacion#clásico)
-* [MiniOS Installer](instalacion#minios-installer) 
+* [MiniOS Installer (Integrado)](instalacion#minios-installer-integrado) 
+* [MiniOS USB Creator (GNU/Linux)](instalacion#minios-usb-creator-gnulinux)
 * [Rufus (Windows)](instalacion#rufus-windows)
 
 ***
@@ -15,8 +19,10 @@ A continuación se va listar todas los métodos de instalación
 ## Clásico
 En esta sección se va explicar sobre como realizar la instalación clásica (antigua), se va realizar los ejemplos en 2 sistemas operativos:
 
-- GNU/Linux
-- Windows
+* Soporte de instalación  
+    * Legacy BIOS
+
+
 
 ### GNU/Linux
 
@@ -61,7 +67,12 @@ reiniciar el equipo, iniciar desde el pendrive y Listo!
 
 ***
 
-## MiniOS installer
+## MiniOS Installer (integrado)
+
+* Soporte de instalación  
+    * Legacy BIOS
+    * EFI
+
 
 En esta sección se va explicar las características que tiene el instalador simple, solo se necesita configurar lo siguiente:
 
@@ -72,6 +83,29 @@ En esta sección se va explicar las características que tiene el instalador sim
 * listo! 
 
 > Recomendación: Utilice los sistemas de archivos nativos de Linux (ext2, ext3, ext4 o btrfs), el resto de sistemas de archivos requieren una configuración extra si el dispositivo tiene un tamaño superior a 16GB
+
+## MiniOS USB Creator (GNU/Linux)
+
+* Soporte de instalación  
+    * Legacy BIOS
+    * EFI
+
+Este programa es un subproyecto desarrollado para MiniOS (No Oficial), la instalación es simple:
+
+### Descargar el paquete DEB
+
+- Descargar [aquí](https://github.com/FershoUno/minios-usb-creator/releases/download/v0.1/minios-usb-creator-0.1.deb)
+
+### Instalación
+
+Es recomendable que el paquete sea instalado mediante el comando `apt`
+
+    sudo apt install ./minioos-usb-creator-0.1.deb 
+
+### 
+
+
+
 
 ## Rufus (Windows)
 
