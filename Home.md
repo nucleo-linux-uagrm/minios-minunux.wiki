@@ -1,9 +1,6 @@
 # Bienvenido a la wiki de minios-minunux! :book: 
 
-
-## Introducción
-
-
+El proyecto “Minunux” consiste en ofrecer soluciones FOSS con una construcción de un sistema Linux que viene incluido un kit de herramientas para el uso académico de los [estudiantes de la Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones (FICCT)](https://www.uagrm.edu.bo/facultades/ficct).
 
 ### Credenciales
 El sistema cuenta con un usuario default con el que el estudiante podrá ingresar al momento de iniciar el sistema
@@ -11,6 +8,4 @@ El sistema cuenta con un usuario default con el que el estudiante podrá ingresa
     estudiante:nucleolinux   (login)
     root:toor
 
-> El sistema esta configurado para que el usuario no requiera ingresar la contraseña cuando este requiera ejecutar con el comando `sudo`
-
-## Caracteristicas
+> Selecciona una de las opciones del menu en la parte derecha 
