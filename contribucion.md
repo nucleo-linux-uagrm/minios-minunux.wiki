@@ -135,6 +135,7 @@ Una vez se tenga listo todo el directorio de trabajo, solo se necesita crear el 
 
 Este comando podrá generar un paquete .deb listo para instalarse mendiante el comando dpkg o apt (recomendable)
 
-### Recursos extra para empaquetar :books: 
+### RECURSOS EXTRAS :books: 
 
-Si desea profundizar mas sobre empaquetar y utilizar diferentes opciones, se sugiere leer esta guía oficial de Debian: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)
+Construyendo mi primer paquete: [Aquí](https://www.debian.org/doc/manuals/debian-handbook/sect.building-first-package.es.html)  
+Archivo de configuración de MiniOS: [Aquí](https://github.com/minios-linux/minios-live/wiki/Configuration-file)
