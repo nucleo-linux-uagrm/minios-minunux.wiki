@@ -31,7 +31,7 @@ Pasos para realizar la instalación de MiniOS Minunux
 se recomienda verificar que los comandos usados en esta guía los tengan presentes en sus sistemas
 Ejecutar los siguientes comandos:
 
-Identificar el dispositivo
+**Identificar el dispositivo**
 
     fernando@home:$ lsblk 
     NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
