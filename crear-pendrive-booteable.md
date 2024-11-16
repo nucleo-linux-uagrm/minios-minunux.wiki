@@ -2,6 +2,8 @@
 
 Esta sección es para explicar como tener un dispositivo (pendrive) booteable para poder iniciar MiniOS en vivo (No instalado)
 
+> Advertencia.- Esto no hara que los datos sean persistentes en MiniOS Minunux
+
 ## Con Ventoy
 Para este ejemplo, se va a tomar como referencia un sistema Linux como host
 1. Descargar Ventoy (tar.gz) desde su sitio web: [https://www.ventoy.net/en/download.html](https://www.ventoy.net/en/download.html)
