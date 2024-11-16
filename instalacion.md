@@ -138,13 +138,13 @@ Este programa es un subproyecto desarrollado para MiniOS (No Oficial), la instal
 
 ### Descargar el paquete DEB
 
-- Descargar [aquí](https://github.com/FershoUno/minios-usb-creator/releases/download/v0.1/minios-usb-creator-0.1.deb)
+- Descargar [aquí](https://github.com/FershoUno/minios-usb-creator/releases/download/v0.1/minios-usb-creator-0.2.deb)
 
 ### Instalación
 
 Es recomendable que el paquete sea instalado mediante el comando `apt`
 
-    sudo apt install ./minioos-usb-creator-0.1.deb 
+    sudo apt install ./minioos-usb-creator-0.2.deb 
 
 ### 
 
